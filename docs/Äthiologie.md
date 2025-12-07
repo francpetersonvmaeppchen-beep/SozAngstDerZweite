@@ -1,0 +1,5 @@
+# Äthiologie:
+
+​Die Soziale Angststörung ist das Ergebnis eines komplexen Zusammenspiels vieler Faktoren.
+​Zum einen spielen genetische Ursachen eine Rolle, da sich bei familiären Häufungen Hinweise auf eine erhöhte Vererbbarkeit ergeben. Zum anderen zeigen viele Betroffene biologische Besonderheiten. Ein besonders empfindliches Nervensystem reagiert bereits auf geringe Auslöser mit starken Stressreaktionen. Auch können Botenstoffe wie Serotonin und Oxytoxin aus dem Gleichgewicht geraten, was beeinflusst, wie Gefühle reguliert und soziale Situationen wahrgenommen werden. Darüber hinaus reagieren bestimmte Hirnregionen, die für Emotionen zuständig sind, besonders empfindlich auf Reize.
+​Des Weiteren wird das Risiko für die Entwicklung einer sozialen Angststörung durch prägende negative Erfahrungen und bestimmte Persönlichkeitsmerkmale erhöht. Zu diesen Risikofaktoren zählen Schüchternheit, ein hohes Harmoniebedürfnis, belastende Kindheitserfahrungen sowie ein überbehütender oder kritischer Erziehungsstil.

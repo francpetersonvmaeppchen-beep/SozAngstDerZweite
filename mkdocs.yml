@@ -1,0 +1,69 @@
+site_name: Soziale Angststörung Verstehen & Bewältigen # Kann angepasst werden
+
+nav:
+    - Wilkommen: 'index.md'
+    - Definition: 'Definition.md'
+    - DSM 5 Kriterien: 'DSM 5.md'
+    - Differenzialdiagnose: 'Deffer.md'
+    - Epidemiologie & Verlauf: 'Epidemio.md'
+    - Äthiologie: 'Äthiologie.md'
+    - Therapie: 'Therapie.md'
+    - Fallbeispiel: 'Fallbeispiel.md'
+    - Quellen: 'Quellen.md'
+   
+
+
+# --- Design & Farbschema ---
+theme:
+  name: material
+  
+  # Farbschema: Ruhig, seriös, vertrauenswürdig.
+  # 'Blue Grey' (Blau-Grau) wirkt beruhigend und professionell.
+  palette:
+    # Helles Farbschema (Default)
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: rose  # Hauptfarbton für Header/Sidebar
+      accent: yellow    # Akzentfarbe für Links/Buttons
+      toggle:
+        icon: material/toggle-switch-off-outline
+        name: Zum dunklen Modus wechseln
+        
+    # Dunkles Farbschema (Dark Mode)
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate # Slate (Schiefer) ist ein angenehmer dunkler Ton
+      primary: blue 
+      accent: red
+      toggle:
+        icon: material/toggle-switch
+        name: Zum hellen Modus wechseln
+        
+  # Schriftarten für Lesbarkeit
+  font:
+    text: Roboto # Klar und gut lesbar für Fließtext
+    code: Roboto Mono # Für Code-Beispiele, falls vorhanden
+    
+  # Icons
+  icon:
+    logo: material/head-lightbulb # Ein allgemeines Symbol für Geist/Psychologie
+    
+  # Sprachpaket (für deutsche Beschriftungen)
+  language: de
+
+# --- Funktionen & Erweiterungen ---
+features:
+  - content.code.copy # Ermöglicht das Kopieren von Code-Blöcken
+  - content.action.edit # Falls Sie einen Bearbeitungs-Button auf GitHub wollen
+  - navigation.tabs       # Oberste Navigationspunkte als Tabs
+  - navigation.sections   # Überschriften in der Sidebar gruppieren
+  - navigation.expand   # Alle Abschnitte standardmäßig erweitern
+  - search.suggest        # Suchvorschläge
+  - search.highlight      # Markieren von Suchergebnissen
+  - search.share          # Teilen der Suchergebnisse
+  
+# --- PyMarkdown Erweiterungen ---
+markdown_extensions:
+  - admonition # Für farbige Hinweis-Blöcke (Tipps, Warnungen, etc.)
+  - pymdownx.details
+  - pymdownx.superfences # Verbessert Code-Blöcke
+  - attr_list # Für die Formatierung von Bildern und Elementen
