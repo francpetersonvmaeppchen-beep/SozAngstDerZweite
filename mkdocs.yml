@@ -67,3 +67,4 @@ markdown_extensions:
   - pymdownx.details
   - pymdownx.superfences # Verbessert Code-Blöcke
   - attr_list # Für die Formatierung von Bildern und Elementen
+
